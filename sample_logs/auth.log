@@ -1,0 +1,15 @@
+Nov 30 09:00:00 demo-host sshd[1001]: Accepted publickey for alice from 192.0.2.44 port 51001 ssh2: ED25519 SHA256:sample
+Nov 30 09:02:00 demo-host sshd[1002]: Failed password for invalid user admin from 203.0.113.10 port 51002 ssh2
+Nov 30 09:03:00 demo-host sshd[1003]: Failed password for root from 203.0.113.10 port 51003 ssh2
+Nov 30 09:04:00 demo-host sshd[1004]: Failed password for guest from 203.0.113.10 port 51004 ssh2
+Nov 30 09:05:00 demo-host sshd[1005]: Failed password for test from 203.0.113.10 port 51005 ssh2
+Nov 30 09:06:00 demo-host sshd[1006]: Failed password for developer from 203.0.113.10 port 51006 ssh2
+Nov 30 09:07:00 demo-host sshd[1007]: Failed password for root from 198.51.100.24 port 51007 ssh2
+Nov 30 09:08:00 demo-host sshd[1008]: Failed password for root from 198.51.100.24 port 51008 ssh2
+Nov 30 09:09:00 demo-host sshd[1009]: Failed password for root from 198.51.100.24 port 51009 ssh2
+Nov 30 09:10:00 demo-host sshd[1010]: Failed password for root from 198.51.100.24 port 51010 ssh2
+Nov 30 09:11:00 demo-host sshd[1011]: Failed password for root from 198.51.100.24 port 51011 ssh2
+Nov 30 09:12:00 demo-host sshd[1012]: Accepted password for root from 198.51.100.24 port 51012 ssh2
+2026-11-30T09:20:00Z demo-host sshd[1013]: Accepted password for bob from 192.0.2.44 port 51013 ssh2
+This is an unrelated kernel message and should be ignored
+not a valid log line
